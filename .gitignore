@@ -1,0 +1,20 @@
+node_modules
+.turbo
+.alchemy
+.env
+
+# START Ruler Generated Files
+*.bak
+.augment/rules/ruler_augment_instructions.md
+.augment/rules/ruler_augment_instructions.md.bak
+.github/copilot-instructions.md
+.github/copilot-instructions.md.bak
+.idx/airules.md
+.idx/airules.md.bak
+.vscode/mcp.json
+.vscode/mcp.json.bak
+AGENTS.md
+AGENTS.md.bak
+opencode.json
+opencode.json.bak
+# END Ruler Generated Files

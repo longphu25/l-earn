@@ -1,0 +1,30 @@
+// Better-T-Stack configuration file
+// safe to delete
+
+{
+	"$schema": "https://r2.better-t-stack.dev/schema.json",
+	"version": "2.37.0",
+	"createdAt": "2025-08-28T03:26:09.177Z",
+	"database": "sqlite",
+	"orm": "drizzle",
+	"backend": "next",
+	"runtime": "bun",
+	"frontend": ["next"],
+	"addons": [
+		"biome",
+		"fumadocs",
+		"husky",
+		"oxlint",
+		"pwa",
+		"ruler",
+		"starlight",
+		"turborepo"
+	],
+	"examples": ["todo"],
+	"auth": false,
+	"packageManager": "bun",
+	"dbSetup": "none",
+	"api": "trpc",
+	"webDeploy": "none",
+	"serverDeploy": "none"
+}
